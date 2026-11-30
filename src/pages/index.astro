@@ -50,7 +50,8 @@ const publications = [
     authors: "Mifu Matsumoto, Yuki Nakanishi, Tomoya Hashiguchi, Hiroaki Ohshima",
     conference: "Behavioural and Social Computing (BESC 2026), LNCS 17175, pp. 598–615, Springer, 2027.",
     paperUrl: "https://link.springer.com/chapter/10.1007/978-981-92-6910-5_34",
-    presentationUrl: "",
+    presentationUrl: "https://besc-conf.org/2026/",
+    presentationLabel: "BESC Page",
     slidesUrl: "",
     bibtex: `@inproceedings{matsumoto2027structured,
   author    = {Matsumoto, Mifu and Nakanishi, Yuki and Hashiguchi, Tomoya and Ohshima, Hiroaki},
@@ -73,6 +74,7 @@ const publications = [
     conference: "第18回データ工学と情報マネジメントに関するフォーラム (DEIM2026), 2K-02, 2026年2月.",
     paperUrl: "/papers/deim2026_2K-02.pdf",
     presentationUrl: "https://pub.confit.atlas.jp/ja/event/deim2026/presentation/2K-02",
+    presentationLabel: "DEIM Page",
     slidesUrl: "",
     bibtex: `@inproceedings{matsumoto2026deim,
   author    = {松本 美風 and 中西 勇輝 and 橋口 友哉 and 大島 裕明},
@@ -269,7 +271,7 @@ const timeline = [
                       {pub.presentationUrl && (
                         <a href={pub.presentationUrl} target="_blank" rel="noopener noreferrer" class="mini-btn">
                           <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-                          DEIM Page
+                          {pub.presentationLabel}
                         </a>
                       )}
                       {pub.slidesUrl && (
